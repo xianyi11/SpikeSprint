@@ -1,0 +1,9 @@
+[submodule "bgemm_bench/third_party/p4/cutlass"]
+	path = bgemm_bench/third_party/p4/cutlass
+	url = https://github.com/NVIDIA/cutlass.git
+[submodule "bgemm_bench/third_party/p4/BitBLAS"]
+	path = bgemm_bench/third_party/p4/BitBLAS
+	url = https://github.com/microsoft/BitBLAS.git
+[submodule "bgemm_bench/third_party/p4/APNN-TC"]
+	path = bgemm_bench/third_party/p4/APNN-TC
+	url = https://github.com/BoyuanFeng/APNN-TC.git

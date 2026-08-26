@@ -1,0 +1,48 @@
+# Python and test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.pkl_memoize_py3/
+.mypy_cache/
+.ruff_cache/
+
+# Local environments and build caches
+.venv/
+.cache/
+build/
+dist/
+*.egg-info/
+*.so
+*.a
+*.o
+*.cubin
+*.ptx
+*.ninja
+
+# Datasets, checkpoints, and model caches
+/data/
+/models/
+/bgemm_bench/data/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.h5
+*.hdf5
+*.npy
+*.npz
+
+# Generated benchmark/profiler artifacts
+/bgemm_bench/results/
+*.sqlite
+*.nsys-rep
+*.ncu-rep
+*.qdrep
+*.log
+*.pdf
+
+# Editor and OS files
+.idea/
+.vscode/
+.DS_Store
+*~

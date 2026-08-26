@@ -1,0 +1,9 @@
+# Torch and torchvision must come from NVIDIA's JetPack-matched aarch64 build.
+numpy<2
+scipy
+PyYAML
+Pillow
+einops
+timm==0.5.4
+ninja
+packaging

@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "created_on": "2026-08-25",
+  "purpose": "Source lock for SpikeSprint Kernel Suite baseline adapters",
+  "sources": {
+    "cutlass": {
+      "path": "cutlass",
+      "upstream": "https://github.com/NVIDIA/cutlass.git",
+      "revision": "f7b19de32c5d1f3cedfc735c2849f12b537522ee",
+      "checkout_clean": true,
+      "tracked_source_files": 5819,
+      "license": "BSD-3-Clause",
+      "license_file": "cutlass/LICENSE.txt",
+      "license_sha256": "6fc6ad419e4d26571a14c7c4d26b65345865c20dd8686ddcf5e8673f54d3d233",
+      "required_header": "cutlass/include/cutlass/cutlass.h"
+    },
+    "bitblas": {
+      "path": "BitBLAS",
+      "upstream": "https://github.com/microsoft/BitBLAS.git",
+      "revision": "0c51e34ac52747aa3f41f8157a253c2d489d2b11",
+      "checkout_clean": true,
+      "tracked_source_files_with_initialized_dependencies": 13706,
+      "license": "MIT",
+      "license_file": "BitBLAS/LICENSE",
+      "license_sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+      "submodules": {
+        "3rdparty/cutlass": "5e497243f7ad13a2aa842143f9b10bbb23d98292",
+        "3rdparty/tilelang": "3198a2f46c373a6b6967bd33332145812a47b44e",
+        "3rdparty/tvm": "b2945254932cffa89922ec7f6e868d726aed0f6a"
+      },
+      "required_tvm_submodules": {
+        "3rdparty/dlpack": "e2bdd3bee8cb6501558042633fa59144cc8b7f5f",
+        "3rdparty/dmlc-core": "09511cf9fe5ff103900a5eafb50870dc84cc17c8",
+        "3rdparty/libbacktrace": "08f7c7e69f8ea61a0c4151359bc8023be8e9217b",
+        "3rdparty/rang": "cabe04d6d6b05356fa8f9741704924788f0dd762",
+        "3rdparty/vta-hw": "36a91576edf633479c78649e050f18dd2ddc8103"
+      },
+      "submodule_policy": "CUDA build dependencies required by scripts/install_p4_bitblas.sh are initialized; unrelated optional nested dependencies are not initialized",
+      "runtime_built": true,
+      "orin_runtime": {
+        "cuda": "12.6",
+        "tvm_library": "BitBLAS/3rdparty/tvm/build/libtvm.so",
+        "tilelang_library": "BitBLAS/3rdparty/tilelang/build/libtilelang.so",
+        "build_jobs": 2,
+        "import_smoke": "PASS",
+        "numpy": "1.24.4",
+        "ml_dtypes": "0.3.2"
+      }
+    },
+    "apnn_tc": {
+      "path": "APNN-TC",
+      "upstream": "https://github.com/BoyuanFeng/APNN-TC.git",
+      "revision": "e4c0541eb04355a5c885e93e89294f6e15b01e07",
+      "checkout_clean": true,
+      "tracked_source_files_with_initialized_dependencies": 4808,
+      "submodules": {
+        "APNN-TC-kernel": "53b42398d834280be2a664eb525c5afac3b90b6f",
+        "cutlass": "f58b843951cac0c904ba5771ee506a4502fd7c69"
+      },
+      "license": "UNDECLARED_AT_REPOSITORY_ROOT",
+      "license_file": null,
+      "kernel_makefile": "APNN-TC/APNN-TC-kernel/bmmaTensorCoreGemm/Makefile",
+      "sm87_source_smoke": {
+        "source": "APNN-TC/APNN-TC-kernel/bmmaTensorCoreGemm/versions/71_bmmaTensorCoreGemm.cu",
+        "configuration": "W1A2 GEMM",
+        "compiler": "CUDA 12.6 nvcc",
+        "target": "sm_87",
+        "compile_exit_code": 0,
+        "run_exit_code": 0,
+        "note": "Upstream CUDA sample helper prints an obsolete architecture label for SM87; the BMMA kernel itself compiled and ran."
+      }
+    }
+  }
+}

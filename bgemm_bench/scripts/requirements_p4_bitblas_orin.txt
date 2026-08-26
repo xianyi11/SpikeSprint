@@ -1,0 +1,6 @@
+-r ../third_party/p4/BitBLAS/requirements.txt
+
+# Jetson PyTorch 2.5.0a0 and the Ubuntu SciPy wheel use the NumPy 1.x ABI.
+# Leaving these unconstrained lets pip select NumPy 2.x and breaks torch/scipy.
+numpy==1.24.4
+ml_dtypes==0.3.2

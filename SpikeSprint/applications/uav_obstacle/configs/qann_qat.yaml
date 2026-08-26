@@ -1,0 +1,11 @@
+data_root: /home/kang_you/binary_neuron/SpikeSprint/third_party/vitfly/training/datasets/data
+split_file: /home/kang_you/binary_neuron/SpikeSprint/data/vitfly/split.json
+epochs: 20
+batch_size: 4
+accumulation_steps: 4
+num_workers: 4
+learning_rate: 0.00002
+weight_decay: 0.05
+amp_dtype: float16
+gradient_checkpointing: true
+seed: 2027

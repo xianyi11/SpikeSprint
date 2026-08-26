@@ -1,0 +1,11 @@
+train_h5: /home/kang_you/binary_neuron/SpikeSprint/data/nearcollision/h5/6ImageTraind2.h5
+validation_h5: /home/kang_you/binary_neuron/SpikeSprint/data/nearcollision/h5/6ImageTest.h5
+epochs: 20
+batch_size: 1
+accumulation_steps: 8
+num_workers: 4
+learning_rate: 0.00002
+weight_decay: 0.05
+amp_dtype: float16
+gradient_checkpointing: true
+seed: 2027

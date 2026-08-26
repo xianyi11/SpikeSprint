@@ -1,0 +1,28 @@
+{
+  "format": "spikesprint_jetson_orin_bundle_v1",
+  "created_utc": "2026-08-15T07:10:51.920289+00:00",
+  "source": {
+    "commit": "76c6e010128eb258baccb982db8727c281138249",
+    "branch": "main",
+    "dirty": true
+  },
+  "build_host": {
+    "machine": "x86_64",
+    "python": "3.12.3"
+  },
+  "target": {
+    "platform": "NVIDIA Jetson Orin",
+    "machine": "aarch64",
+    "minimum_compute_capability": "8.0",
+    "native_extensions_built_on_target": true
+  },
+  "runtime_models": [
+    "nexar_224",
+    "nexar_640",
+    "nexar_720x1080",
+    "vitfly_224",
+    "vitfly_720x1080"
+  ],
+  "integer_evidence_embedded": false,
+  "datasets_embedded": false
+}

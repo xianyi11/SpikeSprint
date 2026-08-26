@@ -1,0 +1,7 @@
+# Optional: only needed after datasets are copied to the Orin.
+h5py
+opencv-python
+decord
+pandas
+scikit-learn
+tqdm

@@ -1,0 +1,15 @@
+data_root: /home/kang_you/binary_neuron/SpikeSprint/data/nexar/raw
+split_root: /home/kang_you/binary_neuron/SpikeSprint/data/nexar/splits
+target_fps: 8
+history: 16
+windows_per_video: 4
+epochs: 10
+batch_size: 1
+accumulation_steps: 8
+num_workers: 4
+learning_rate: 0.00002
+weight_decay: 0.05
+amp_dtype: float16
+gradient_checkpointing: true
+seed: 2027
+

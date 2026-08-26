@@ -1,0 +1,11 @@
+{
+  "datasets_embedded": false,
+  "violations": [],
+  "excluded": [
+    "SpikeSprint/data",
+    "SpikeSprint/third_party",
+    "feature caches",
+    "raw videos/images/HDF5",
+    "training and validation prediction logs"
+  ]
+}
